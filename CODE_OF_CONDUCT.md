@@ -31,7 +31,7 @@ ZapoCuts maintainers are responsible for clarifying and enforcing these standard
 
 To report unacceptable behaviour, contact the maintainers at:
 
-**[CONDUCT_CONTACT_EMAIL — placeholder, to be added before publishing]**
+**support@zapocuts.com**
 
 All reports will be reviewed promptly and fairly. Maintainers will respect the privacy and security of the person reporting.
 
