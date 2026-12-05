@@ -9,7 +9,7 @@ We take the security of ZapoCuts and the people who use it seriously. If you bel
 Report vulnerabilities privately using one of these options:
 
 1. **GitHub private vulnerability reporting.** If it's enabled on the affected repository, open the repository's **Security** tab and select **Report a vulnerability**.
-2. **Email.** Send details to **[SECURITY_CONTACT_EMAIL — placeholder, to be added before publishing]**.
+2. **Email.** Send details to **support@zapocuts.com**.
 
 Please include as much of the following as you can:
 
